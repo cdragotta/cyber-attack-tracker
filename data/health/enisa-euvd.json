@@ -2,8 +2,8 @@
  "url": "https://euvd.enisa.europa.eu",
  "license": "ENISA public service",
  "signal": "EU vulnerability IDs",
- "last_attempt": "2026-11-27T15:32:18Z",
- "last_success": "2026-11-27T15:32:18Z",
- "records": 276,
+ "last_attempt": "2026-11-28T14:29:10Z",
+ "last_success": "2026-11-28T14:29:10Z",
+ "records": 277,
  "error": ""
 }
