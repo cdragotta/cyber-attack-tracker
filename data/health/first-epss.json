@@ -2,8 +2,8 @@
  "url": "https://www.first.org/epss",
  "license": "Free, no registration",
  "signal": "Exploit probability",
- "last_attempt": "2026-12-16T01:30:24Z",
- "last_success": "2026-12-16T01:30:24Z",
- "records": 349,
+ "last_attempt": "2026-12-16T16:17:22Z",
+ "last_success": "2026-12-16T16:17:22Z",
+ "records": 351,
  "error": ""
 }
