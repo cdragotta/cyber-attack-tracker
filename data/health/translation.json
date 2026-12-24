@@ -2,17 +2,14 @@
  "url": "https://www.argosopentech.com",
  "license": "Argos Translate models, open source (run on GitHub)",
  "signal": "English translations",
- "last_attempt": "2026-12-24T17:21:58Z",
- "last_success": "2026-12-24T17:21:58Z",
- "records": 17,
+ "last_attempt": "2026-12-24T22:57:23Z",
+ "last_success": "2026-12-24T22:57:23Z",
+ "records": 1,
  "error": "",
  "detail": {
   "new_translations": {
-   "fr": 5,
-   "it": 4,
-   "nl": 6,
-   "de": 2
+   "it": 1
   },
-  "cached": 2858
+  "cached": 2859
  }
 }
