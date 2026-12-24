@@ -2,12 +2,12 @@
  "url": "https://isc.sans.edu",
  "license": "SANS ISC / DShield API, free; attribution requested",
  "signal": "Attack-map sensor observations",
- "last_attempt": "2026-12-23T12:41:25Z",
- "last_success": "2026-12-23T12:41:25Z",
+ "last_attempt": "2026-12-24T12:45:58Z",
+ "last_success": "2026-12-24T12:45:58Z",
  "records": 100,
  "error": "",
  "detail": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "sources_keys": [
    "attacks",
    "count",
@@ -15,7 +15,7 @@
    "ip",
    "lastseen"
   ],
-  "lookups_fresh": 86,
+  "lookups_fresh": 2,
   "ports_keys": [
    "rank",
    "records",
