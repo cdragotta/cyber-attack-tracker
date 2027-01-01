@@ -2,8 +2,8 @@
  "url": "https://github.com/pulsedive/certrss",
  "license": "Public RSS (official CERTs)",
  "signal": "Official alerts",
- "last_attempt": "2027-01-01T16:44:47Z",
- "last_success": "2027-01-01T16:44:47Z",
+ "last_attempt": "2027-01-01T23:38:53Z",
+ "last_success": "2027-01-01T23:38:53Z",
  "records": 348,
  "error": "",
  "detail": {
